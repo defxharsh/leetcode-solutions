@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/defxharsh/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/defxharsh/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/defxharsh/leetcode-solutions/tree/master/0040-combination-sum-ii) |
+| [0048-rotate-image](https://github.com/defxharsh/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/defxharsh/leetcode-solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/defxharsh/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/defxharsh/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/defxharsh/leetcode-solutions/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/defxharsh/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/defxharsh/leetcode-solutions/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/defxharsh/leetcode-solutions/tree/master/0268-missing-number) |
 ## Recursion
@@ -137,4 +139,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1683-invalid-tweets](https://github.com/defxharsh/leetcode-solutions/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/defxharsh/leetcode-solutions/tree/master/1729-find-followers-count) |
 | [1757-recyclable-and-low-fat-products](https://github.com/defxharsh/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/defxharsh/leetcode-solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
