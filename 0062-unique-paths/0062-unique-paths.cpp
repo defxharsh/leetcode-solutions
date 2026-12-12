@@ -1,34 +1,34 @@
+
 class Solution {
-    public:
-    int path(int row,int col,int m,int n,vector<vector<int>>&dp){
-        int cnt=0;
-        if(row>=m||col>=n){
-            return 0;
-        }
-        if(m-1==row&&n-1==col){
-            return 1;
-        }
-        if(dp[row][col]!=-1){
-            return dp[row][col];
-        }
-        int left=path(row+1,col,m,n,dp);
-        int right=path(row,col+1,m,n,dp);
-        dp[row][col]=left+right; 
-        return dp[row][col];
-    }
 public:
     int uniquePaths(int m, int n) {
-        vector<vector<int>>dp(m+1,vector<int>(n+1,-1));
 
-        if(m==0&&n==0){
-            return 0;
+        vector<vector<int>> dp(m, vector<int>(n, 0));
+
+        dp[m-1][n-1] = 1;
+
+        for(int i=m-1; i>=0; i--){
+            for(int j=n-1; j>=0; j--){
+
+                if(i==m-1 && j==n-1){
+                    continue;
+                }
+
+                int right = 0;
+                int down = 0;
+
+                if(j+1<n){
+                    right = dp[i][j+1];
+                }
+
+                if(i+1<m){
+                    down = dp[i+1][j];
+                }
+
+                dp[i][j] = right + down;
+            }
         }
-        /*
-        int cnt=0;
-        cnt+=path(0,0,m,n,dp);
-        return cnt;*/
 
-        return path(0,0,m,n,dp);
-        
+        return dp[0][0];
     }
 };
